@@ -6,8 +6,8 @@ public class Problems {
     // Random number guessing game
     public static void main(String[] args) {
         Random rand = new Random();
-        int numberToGuess = rand.nextInt(100) + 1;
-        Scanner scanner = new Scanner(System.in);
+        int numberToGuess = rand.nextInt(100) + 1
+        Scanner scanner = new ScannerSystem.in);
         int guess;
         boolean hasGuessedCorrectly = false;
 
@@ -18,7 +18,7 @@ public class Problems {
             guess = scanner.nextInt();
 
             if (guess < numberToGuess) {
-                System.out.println("Too low!");
+                Systeprintln("Too low!");
             } else if (guess > numberToGuess) {
                 System.out.println("Too high!");
             } else {
